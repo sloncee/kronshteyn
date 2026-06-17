@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="parts">
+      <UniqueIdentifier>{68de96aa-ccf5-4e88-87cb-d2248bb57d62}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="korpus.cpp">
+      <Filter>parts</Filter>
+    </ClCompile>
+    <ClCompile Include="opora.cpp">
+      <Filter>parts</Filter>
+    </ClCompile>
+    <ClCompile Include="krishka.cpp">
+      <Filter>parts</Filter>
+    </ClCompile>
+    <ClCompile Include="assembly.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="params.h" />
+    <ClInclude Include="utils.h" />
+    <ClInclude Include="korpus.h">
+      <Filter>parts</Filter>
+    </ClInclude>
+    <ClInclude Include="krishka.h">
+      <Filter>parts</Filter>
+    </ClInclude>
+    <ClInclude Include="opora.h">
+      <Filter>parts</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

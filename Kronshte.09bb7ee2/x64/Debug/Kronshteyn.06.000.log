@@ -1,0 +1,25 @@
+﻿  korpus.cpp
+  krishka.cpp
+  Kronshteyn.cpp
+C:\Program Files\Siemens\NX 10.0\UGOPEN\NXOpen\NXException.hxx(26,53): warning C4275: non dll-interface class 'std::exception' used as base for dll-interface class 'NXOpen::NXException'
+  (compiling source file 'Kronshteyn.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\vcruntime_exception.h(49,35):
+      see declaration of 'std::exception'
+      C:\Program Files\Siemens\NX 10.0\UGOPEN\NXOpen\NXException.hxx(26,27):
+      see declaration of 'NXOpen::NXException'
+  
+C:\Users\Софья\Downloads\Дорофеева Софья, 8 группа\Kronshteyn.06.000\Kronshteyn.cpp(73,23): warning C4101: 'ex': unreferenced local variable
+  main.cpp
+C:\Program Files\Siemens\NX 10.0\UGOPEN\NXOpen\NXException.hxx(26,53): warning C4275: non dll-interface class 'std::exception' used as base for dll-interface class 'NXOpen::NXException'
+  (compiling source file 'main.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\vcruntime_exception.h(49,35):
+      see declaration of 'std::exception'
+      C:\Program Files\Siemens\NX 10.0\UGOPEN\NXOpen\NXException.hxx(26,27):
+      see declaration of 'NXOpen::NXException'
+  
+  assembly.cpp
+  opora.cpp
+  params.cpp
+  Generating Code...
+     Creating library C:\Users\Софья\Downloads\Дорофеева Софья, 8 группа\Kronshteyn.06.000\x64\Debug\Kronshteyn.06.000.lib and object C:\Users\Софья\Downloads\Дорофеева Софья, 8 группа\Kronshteyn.06.000\x64\Debug\Kronshteyn.06.000.exp
+  Kronshteyn.06.000.vcxproj -> C:\Users\Софья\Downloads\Дорофеева Софья, 8 группа\Kronshteyn.06.000\x64\Debug\Kronshteyn.06.000.dll
